@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-plus-jakarta), sans-serif;
+  --color-primary: #f8fafc;
+  --color-primary-dark: #0f172a;
+}
+
+:root {
+  --background: #f8fbff;
+  --foreground: #64748b;
+  --text-main: #6B7280;
+  --text-primary: #1e3a8a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b1120;
+    --foreground: #94a3b8;
+    --text-main: #9ca3af;
+    --text-primary: #93c5fd;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.blob-bg {
+  position: absolute;
+  border-radius: 9999px;
+  background-color: rgba(224, 236, 255, 0.4);
+  z-index: -1;
+}
+
+/* Base styles for dark mode blobs */
+@media (prefers-color-scheme: dark) {
+  .blob-bg {
+    background-color: rgba(30, 58, 138, 0.15);
+  }
+}
